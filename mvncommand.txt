@@ -1,0 +1,1 @@
+mvn clean verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar "-Dsonar.projectKey=petri_grp_6_tom_et_thomas" "-Dsonar.projectName='petri_grp_6_tom_et_thomas'" "-Dsonar.host.url=http://localhost:9000" "-Dsonar.token=sqp_c35b7b5d943ec67e8a2b6985e29abeb807ae34b3"
