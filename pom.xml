@@ -31,6 +31,10 @@
                 <configuration>
                     <source>1.8</source>
                     <target>1.8</target>
+                    <excludes>
+                        <exclude>org/pneditor/petrinet/models/MAPD_PETRI_GRP_6/src/tests/**</exclude>
+                        <exclude>org/pneditor/petrinet/models/MAPD_PETRI_GRP_6/target/**</exclude>
+                    </excludes>
                 </configuration>
             </plugin>
 
