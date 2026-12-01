@@ -1,3 +1,15 @@
+# Build Maven
+target/
+
+# IntelliJ
 .idea/
-out/
 *.iml
+out/
+
+# Commande Sonar
+mvncommand.txt
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+*.swp
