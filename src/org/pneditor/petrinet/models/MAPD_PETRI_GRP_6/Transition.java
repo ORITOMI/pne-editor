@@ -1,4 +1,4 @@
-package main;
+package org.pneditor.petrinet.models.MAPD_PETRI_GRP_6;
 
 import java.util.List;
 

@@ -1,7 +1,4 @@
-package main;
-
-import exception.ImpossibleArcException;
-import exception.ImpossibleWeightException;
+package org.pneditor.petrinet.models.MAPD_PETRI_GRP_6;
 
 public class Arc {
     private int weight;

@@ -1,4 +1,4 @@
-package main;
+package org.pneditor.petrinet.models.MAPD_PETRI_GRP_6;
 
 public class Place implements Node {
     private int tokens;

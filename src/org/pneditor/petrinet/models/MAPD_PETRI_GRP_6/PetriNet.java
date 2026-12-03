@@ -1,6 +1,4 @@
-package main;
-
-import exception.ImpossibleArcException;
+package org.pneditor.petrinet.models.MAPD_PETRI_GRP_6;
 
 import java.util.ArrayList;
 import java.util.List;

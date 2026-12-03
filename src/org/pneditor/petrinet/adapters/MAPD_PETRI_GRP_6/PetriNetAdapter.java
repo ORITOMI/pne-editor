@@ -2,12 +2,14 @@ package org.pneditor.petrinet.adapters.MAPD_PETRI_GRP_6;
 
 import java.util.ArrayList;
 
-import main.Arc;
-import main.EmptyingArc;
-import main.Node;
-import main.Place;
-import main.Transition;
-import main.ZeroArc;
+import org.pneditor.petrinet.models.MAPD_PETRI_GRP_6.Arc;
+import org.pneditor.petrinet.models.MAPD_PETRI_GRP_6.EmptyingArc;
+import org.pneditor.petrinet.models.MAPD_PETRI_GRP_6.ImpossibleArcException;
+import org.pneditor.petrinet.models.MAPD_PETRI_GRP_6.Node;
+import org.pneditor.petrinet.models.MAPD_PETRI_GRP_6.PetriNet;
+import org.pneditor.petrinet.models.MAPD_PETRI_GRP_6.Place;
+import org.pneditor.petrinet.models.MAPD_PETRI_GRP_6.Transition;
+import org.pneditor.petrinet.models.MAPD_PETRI_GRP_6.ZeroArc;
 
 import org.pneditor.petrinet.AbstractArc;
 import org.pneditor.petrinet.AbstractNode;
@@ -17,11 +19,9 @@ import org.pneditor.petrinet.PetriNetInterface;
 import org.pneditor.petrinet.ResetArcMultiplicityException;
 import org.pneditor.petrinet.UnimplementedCaseException;
 
-import exception.ImpossibleArcException;
-
 public class PetriNetAdapter extends PetriNetInterface {
 
-	private final main.PetriNet model = new main.PetriNet(
+	private final PetriNet model = new PetriNet(
 			new ArrayList<Place>(), new ArrayList<Transition>(), new ArrayList<Arc>());
 
 	@Override
